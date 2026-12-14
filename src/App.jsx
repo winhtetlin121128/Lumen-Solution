@@ -1,8 +1,14 @@
+import { Route, Routes, BrowserRouter } from 'react-router-dom';
+import Homeroute from './app/home';
+import Projectroute from './app/project';
 
 export default function App() {
   return (
-    <div>
-      <h3>Hello World</h3>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path='/' element={<Homeroute />} />
+        <Route path='/project' element={<Projectroute />}/>
+      </Routes>
+    </BrowserRouter>
   )
 }
