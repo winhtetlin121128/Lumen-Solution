@@ -38,7 +38,7 @@ export default function Navbar({ ScrollToSection, HomeRef }) {
                     <span className='font-[Inter] text-[17px]'>Tech Wolves</span>
                 </div>
 
-                <ul className="hidden lg:flex gap-1 items-center w-[60%] justify-center text-[15px]">
+                <ul className="hidden lg:flex gap-1 items-center w-[60%] justify-center text-[13px]">
                     {
                         Menuitem.map((data, index) => {
                             return (
@@ -50,7 +50,7 @@ export default function Navbar({ ScrollToSection, HomeRef }) {
                     }
                 </ul>
 
-                <div className="flex gap-5 w-[20%] justify-end text-[15px] font-[Inter]">
+                <div className="flex gap-5 w-[20%] justify-end text-[13px] font-[Inter]">
                     <button className='flex items-center gap-2'><img src={Language} className='w-3.5'/>English</button>
                     <button className="pl-3 pr-3 pt-1 pb-1 bg-[#000000] text-[#ffffff] rounded-3xl">Contact</button>
                 </div>

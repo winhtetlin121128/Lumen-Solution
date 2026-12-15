@@ -4,7 +4,7 @@ const Tech = ["React", "Next.js", "TailwindCss", "JavaScript", "TypeScript", "HT
 export default function Techstack() {
     return (
         <div className="w-full h-10 flex items-center justiy-center mt-20 mask-x-from-85% mask-x-to-98%">
-            <ul className="flex gap-15 justify-center w-full overflow-hidden">
+            <ul className="flex gap-15 justify-center w-full overflow-hidden lg:w-320">
                 {
                     Tech.slice(0, 13).map((data, index) => {
                         return (
