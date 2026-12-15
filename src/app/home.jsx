@@ -1,13 +1,15 @@
 import { useRef } from 'react';
 
 import Homepagehero from '../components/hero';
-import Preproject from '../components/preproject';
+import Servicesection from '../components/service';
 import Navbar from '../components/ui/navbar';
 import Background from '../components/ui/background';
+import Service from '../components/service';
 
 const Home = () => {
 
     const HomeRef = useRef(null);
+    const ServiceRef = useRef(null);
 
     const ScrollToSection = (ref) => {
         ref.current?.scrollIntoView({
@@ -25,11 +27,14 @@ const Home = () => {
                 <Navbar 
                 ScrollToSection = {ScrollToSection}
                 HomeRef = {HomeRef}
+                ServiceRef = {ServiceRef}
                 />
                 <Homepagehero 
                 HomeRef= {HomeRef}
                 />
-                <Preproject />
+                <Servicesection 
+                ServiceRef = {ServiceRef}
+                />
             </div>
         </div>
     )

@@ -1,11 +1,11 @@
-const Menuitem = ["Home", "Project", "Process", "How it work", "FAQs"];
+const Menuitem = ["Home", "Project", "Services", "How it work", "FAQs"];
 import Logo from '/public/icon/CyberLogo.png';
 import Language from '/public/icon/language.png';
 
 import { useEffect, useState } from "react";
 import { data } from "react-router-dom";
 
-export default function Navbar({ ScrollToSection, HomeRef }) {
+export default function Navbar({ ScrollToSection, HomeRef, ServiceRef }) {
 
     const [isActive, setIsActive] = useState("Home");
     const [isScrolled, setIsScrolled] = useState(false);
@@ -28,6 +28,7 @@ export default function Navbar({ ScrollToSection, HomeRef }) {
         setIsActive(data)
 
         data === "Home" ? ScrollToSection(HomeRef) : ""
+        data === "Services" ? ScrollToSection(ServiceRef) : ""
     }
 
     return (
@@ -51,8 +52,8 @@ export default function Navbar({ ScrollToSection, HomeRef }) {
                 </ul>
 
                 <div className="flex gap-5 w-[20%] justify-end text-[13px] font-[Inter]">
-                    <button className='flex items-center gap-2'><img src={Language} className='w-3.5'/>English</button>
-                    <button className="pl-3 pr-3 pt-1 pb-1 bg-[#000000] text-[#ffffff] rounded-3xl">Contact</button>
+                    <button className='flex items-center gap-2 cursor-pointer'><img src={Language} className='w-3.5'/>English</button>
+                    <button className="pl-3 pr-3 pt-1 pb-1 bg-[#000000] text-[#ffffff] rounded-3xl cursor-pointer">Contact</button>
                 </div>
             </nav>
         </div>
