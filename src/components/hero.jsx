@@ -5,7 +5,7 @@ import Arrow from '/public/icon/arrow.png';
 export default function HeroSession({ ScrollToSection, HomeRef, ServiceRef }) {
     return (
         <div ref={HomeRef} className="w-full h-[100vh] pt-20 justify-center flex items-center">
-            <div className="w-full lg:w-320 border-b border-[#000000]/20 pb-30"> 
+            <div className="w-full lg:w-320 pb-30"> 
                 <header className="flex justify-center w-full h-20 items-center">
                     <span className="flex pl-4 pr-4 pt-1 pb-1 border border-[#000000]/20 font-[Inter] rounded-3xl flex items-center gap-2 text-[13px] text-[#000000]/60"><div className="w-2 h-2 rounded-3xl bg-green-600"></div>// Open for new projects</span>
                 </header>

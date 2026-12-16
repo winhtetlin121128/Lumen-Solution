@@ -6,6 +6,7 @@ import HowitworkSection from '../components/howitwork';
 import Navbar from '../components/ui/navbar';
 import Background from '../components/ui/background';
 import Lenis from 'lenis';
+import Processbar from '../components/ui/process';
 
 const Home = () => {
 
@@ -35,6 +36,7 @@ const Home = () => {
             <Background />
 
             <div className='absolute w-full'>
+                <Processbar />
                 <Navbar 
                 ScrollToSection = {ScrollToSection}
                 HomeRef = {HomeRef}

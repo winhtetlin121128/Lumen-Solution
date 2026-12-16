@@ -7,7 +7,7 @@ import Supportteam from '/public/icon/support.png';
 
 export default function Service({ ServiceRef }) {
     return (
-        <div ref={ServiceRef} className="w-full h-[100%] flex justify-center pt-30 pb-30">
+        <div ref={ServiceRef} className="w-full flex justify-center pt-30 pb-30">
             <div className="w-full h-full lg:w-320">
                 <header className="w-full h-50 flex flex-col items-center">
                     <span className="pb-0.5 pt-0.5 pl-3 pr-3 text-center bg-[#ffb937] text-[#000000] font-[Inter] text-[13px] font-medium">WHAT WE DO</span>
