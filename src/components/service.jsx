@@ -13,12 +13,12 @@ export default function Service({ ServiceRef }) {
                     <span className="pb-0.5 pt-0.5 pl-3 pr-3 text-center bg-[#ffb937] text-[#000000] font-[Inter] text-[13px] font-medium">WHAT WE DO</span>
 
                     <h3 className="font-[Inter] mt-7 text-[30px] font-bold">How we help you build.</h3>
-                    <p className="font-[Inter] mt-2 text-[15px] text-[#000000]/60 w-180 text-center">
+                    <p className="font-[Inter] mt-2 text-[15px] text-[#000000]/60 w-full lg:w-180 text-center">
                         Backed by developers with 1–3+ years of hands-on experience and 4 delivered projects, we cover product design, web and app development, custom solutions, and ongoing support.
                     </p>
                 </header>
 
-                <main className="grid grid-cols-1 lg:grid-cols-12 gap-3 h-120 p-5">
+                <main className="grid grid-cols-1 lg:grid-cols-12 gap-3 h-120 p-15 lg:p-5">
                     <div className="lg:col-span-4 flex gap-3">
                         <div className="bg-[#000000]/90 w-full h-full rounded-3xl p-5 flex flex-col justify-between">
                             <div className='flex flex-col gap-2'>

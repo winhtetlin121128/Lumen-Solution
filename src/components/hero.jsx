@@ -13,7 +13,7 @@ export default function HeroSession({ HomeRef }) {
                     <h3 className="font-[Inter] text-[30px] font-medium text-[#000000]/80">From bold ideas,</h3>
                     <h3 className="font-[Inter] text-[30px] font-medium text-[#000000]/80"> to powerful <span className="font-bold">digital products.</span></h3>
 
-                    <p className="text-[15px] w-150 text-center mt-5 text-[#000000]/60 font-[Inter]">
+                    <p className="text-[15px] w-full lg:w-150 text-center mt-5 text-[#000000]/60 font-[Inter]">
                         We are TechWolves — a passionate team of developers, innovators, and problem-solvers building digital experiences that make a difference.
                     </p>
 
