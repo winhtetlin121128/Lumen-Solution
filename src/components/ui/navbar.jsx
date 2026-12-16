@@ -1,4 +1,4 @@
-const Menuitem = ["Home", "Project", "Services", "How it work", "FAQs"];
+const Menuitem = ["Home", "Project", "Services", "How it work", "FAQs", "More"];
 import Language from '/public/icon/language.png';
 
 import { useEffect, useState } from "react";
