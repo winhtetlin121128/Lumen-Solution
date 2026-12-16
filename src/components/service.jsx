@@ -18,7 +18,7 @@ export default function Service({ ServiceRef }) {
                     </p>
                 </header>
 
-                <main className="grid grid-cols-1 lg:grid-cols-12 gap-3 h-120 p-15 lg:p-5">
+                <main className="grid grid-cols-1 lg:grid-cols-12 gap-3 p-15 lg:p-5">
                     <div className="lg:col-span-4 flex gap-3">
                         <div className="bg-[#000000]/90 w-full h-full rounded-3xl p-5 flex flex-col justify-between">
                             <div className='flex flex-col gap-2'>
