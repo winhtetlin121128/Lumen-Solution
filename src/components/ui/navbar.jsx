@@ -1,11 +1,10 @@
 const Menuitem = ["Home", "Project", "Services", "How it work", "FAQs"];
-import Logo from '/public/icon/CyberLogo.png';
 import Language from '/public/icon/language.png';
 
 import { useEffect, useState } from "react";
 import { data } from "react-router-dom";
 
-export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, HowitworkRef }) {
+export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, HowitworkRef, FAQRef }) {
 
     const [isActive, setIsActive] = useState("Home");
     const [isScrolled, setIsScrolled] = useState(false);
@@ -30,14 +29,14 @@ export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, Howitwork
         data === "Home" ? ScrollToSection(HomeRef) : ""
         data === "Services" ? ScrollToSection(ServiceRef) : ""
         data === "How it work" ? ScrollToSection(HowitworkRef) : ""
+        data === "FAQs" ? ScrollToSection(FAQRef) : ""
     }
 
     return (
         <div className={`w-full h-18 flex justify-center sticky z-50 top-0 border-[#000000]/20 ${isScrolled ? "border-b border-[#000000]/20 bg-white/80 backdrop-blur-lg" : "bg-white border-b border-transparent"} transition-all duration-200`}>
             <nav className="w-full h-full lg:w-320 flex justify-between items-center pl-5 pr-5">
                 <div className="w-[20%] flex items-center gap-3">
-                    <img src={Logo} className='w-8 shadow-lg rounded-xl'/>
-                    <span className='font-[Inter] text-[17px]'>Tech Wolves</span>
+                    <span className='font-[LilitaOne] text-[18px] text-[#000000]/80'>Lumen</span>
                 </div>
 
                 <ul className="hidden lg:flex gap-1 items-center w-[60%] justify-center text-[13px]">

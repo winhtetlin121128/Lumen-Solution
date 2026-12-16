@@ -15,7 +15,7 @@ export default function HeroSession({ ScrollToSection, HomeRef, ServiceRef }) {
                     <h3 className="font-[Inter] text-[30px] font-medium text-[#000000]/80"> to powerful <span className="font-bold">digital products.</span></h3>
 
                     <p className="text-[15px] w-full lg:w-150 text-center mt-5 text-[#000000]/60 font-[Inter]">
-                        We are TechWolves — a passionate team of developers, innovators, and problem-solvers building digital experiences that make a difference.
+                        We are Lumen — a passionate team of developers, innovators, and problem-solvers building digital experiences that make a difference.
                     </p>
 
                     <button onClick={() => ScrollToSection(ServiceRef)} className="bg-[#000000] text-[#ffffff] mt-10 pl-4 pr-4 pt-2 pb-2 rounded-3xl text-[15px] cursor-pointer flex items-center gap-3 hover:scale-[1.05] transition duration-150 shadow-lg">Get Started <div className="border p-1 rounded-3xl"><img src={Arrow} className="w-3"/></div></button>

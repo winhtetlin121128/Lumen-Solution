@@ -3,7 +3,9 @@ import { useRef, useEffect } from 'react';
 import Homepagehero from '../components/hero';
 import Servicesection from '../components/service';
 import HowitworkSection from '../components/howitwork';
+import FAQssection from '../components/faq';
 import Navbar from '../components/ui/navbar';
+import Footersection from '../components/ui/footer';
 import Background from '../components/ui/background';
 import Lenis from 'lenis';
 import Processbar from '../components/ui/process';
@@ -13,6 +15,7 @@ const Home = () => {
     const HomeRef = useRef(null);
     const ServiceRef = useRef(null);
     const HowitworkRef = useRef(null);
+    const FAQRef = useRef(null);
     
     useEffect(() => {
         const lenis = new Lenis();
@@ -31,7 +34,7 @@ const Home = () => {
     }
 
     return (
-        <div className='w-full h-full flex flex-col relaive'>
+        <div className='w-full h-full flex flex-col relative'>
 
             <Background />
 
@@ -42,6 +45,7 @@ const Home = () => {
                 HomeRef = {HomeRef}
                 ServiceRef = {ServiceRef}
                 HowitworkRef = {HowitworkRef}
+                FAQRef = {FAQRef}
                 />
                 <Homepagehero 
                 HomeRef= {HomeRef}
@@ -53,6 +57,13 @@ const Home = () => {
                 />
                 <HowitworkSection
                 HowitworkRef = {HowitworkRef}
+                />
+                <FAQssection 
+                FAQRef = {FAQRef}
+                />
+                <Footersection 
+                ScrollToSection = {ScrollToSection}
+                HomeRef = {HomeRef}
                 />
             </div>
         </div>
