@@ -18,7 +18,7 @@ export default function Footer({ HomeRef, ScrollToSection}) {
                     <div className="w-full flex items-center gap-3 border-b border-[#ffffff]/20 pb-10">
                         <div className="w-[50%] flex flex-col items-start">
                             <h3 className="font-[LilitaOne] text-[18px] text-[#ffffff]">Lumen</h3>
-                            <div className="gap-3 font-[Inter] bg-[#ffffff]/10 text-[13px] border border-[#ffffff]/20 font-medium pl-4 pr-4 pt-0.5 pb-0.5 flex justify-center items-center mt-3 rounded-3xl">
+                            <div className="gap-3 font-[Inter] bg-[#ffffff]/10 text-[13px] border border-[#ffffff]/20 font-medium pl-4 pr-4 pt-1 pb-1 flex justify-center items-center mt-3 rounded-3xl">
                                 <div className="w-2 h-2 rounded-3xl bg-green-600"> </div>
                                 <span className=" text-[#ffffff]">One Stop IT Solution</span>
                             </div>
