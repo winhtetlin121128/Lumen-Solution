@@ -64,7 +64,7 @@ export default function FAQs({ FAQRef }) {
 
                                             <button
                                                 onClick={() => setIsOpen(isOpen === index ? null : index)}
-                                                className={`font-medium text-[20px] flex items-center justify-center text-blue-600 transition-transform duration-300 ${
+                                                className={`font-medium text-[20px] flex items-center justify-center text-blue-600 transition-transform duration-400 ${
                                                     isOpen === index ? "rotate-45" : "rotate-0"
                                                 }`}
                                             >
