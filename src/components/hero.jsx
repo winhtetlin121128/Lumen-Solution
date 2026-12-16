@@ -1,7 +1,8 @@
+import Service from "./service";
 import Techstack from "./ui/techstack";
 import Arrow from '/public/icon/arrow.png';
 
-export default function HeroSession({ HomeRef }) {
+export default function HeroSession({ ScrollToSection, HomeRef, ServiceRef }) {
     return (
         <div ref={HomeRef} className="w-full h-[100vh] pt-20 justify-center flex items-center">
             <div className="w-full lg:w-320 border-b border-[#000000]/20 pb-30"> 
@@ -17,7 +18,7 @@ export default function HeroSession({ HomeRef }) {
                         We are TechWolves — a passionate team of developers, innovators, and problem-solvers building digital experiences that make a difference.
                     </p>
 
-                    <button className="bg-[#000000] text-[#ffffff] mt-10 pl-4 pr-4 pt-2 pb-2 rounded-3xl text-[15px] cursor-pointer flex items-center gap-3 hover:scale-[1.05] transition duration-150 shadow-lg">Get Started <div className="border p-1 rounded-3xl"><img src={Arrow} className="w-3"/></div></button>
+                    <button onClick={() => ScrollToSection(ServiceRef)} className="bg-[#000000] text-[#ffffff] mt-10 pl-4 pr-4 pt-2 pb-2 rounded-3xl text-[15px] cursor-pointer flex items-center gap-3 hover:scale-[1.05] transition duration-150 shadow-lg">Get Started <div className="border p-1 rounded-3xl"><img src={Arrow} className="w-3"/></div></button>
                 </div>
 
                 <Techstack />

@@ -31,6 +31,8 @@ const Home = () => {
                 />
                 <Homepagehero 
                 HomeRef= {HomeRef}
+                ServiceRef = {ServiceRef}
+                ScrollToSection={ScrollToSection}
                 />
                 <Servicesection 
                 ServiceRef = {ServiceRef}
