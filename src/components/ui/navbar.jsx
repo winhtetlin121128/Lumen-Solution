@@ -5,7 +5,7 @@ import Language from '/public/icon/language.png';
 import { useEffect, useState } from "react";
 import { data } from "react-router-dom";
 
-export default function Navbar({ ScrollToSection, HomeRef, ServiceRef }) {
+export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, HowitworkRef }) {
 
     const [isActive, setIsActive] = useState("Home");
     const [isScrolled, setIsScrolled] = useState(false);
@@ -29,6 +29,7 @@ export default function Navbar({ ScrollToSection, HomeRef, ServiceRef }) {
 
         data === "Home" ? ScrollToSection(HomeRef) : ""
         data === "Services" ? ScrollToSection(ServiceRef) : ""
+        data === "How it work" ? ScrollToSection(HowitworkRef) : ""
     }
 
     return (

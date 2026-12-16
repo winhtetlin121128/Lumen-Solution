@@ -1,15 +1,26 @@
-import { useRef } from 'react';
+import { useRef, useEffect } from 'react';
 
 import Homepagehero from '../components/hero';
 import Servicesection from '../components/service';
+import HowitworkSection from '../components/howitwork';
 import Navbar from '../components/ui/navbar';
 import Background from '../components/ui/background';
-import Service from '../components/service';
+import Lenis from 'lenis';
 
 const Home = () => {
 
     const HomeRef = useRef(null);
     const ServiceRef = useRef(null);
+    const HowitworkRef = useRef(null);
+    
+    useEffect(() => {
+        const lenis = new Lenis();
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+    }, []);
 
     const ScrollToSection = (ref) => {
         ref.current?.scrollIntoView({
@@ -28,6 +39,7 @@ const Home = () => {
                 ScrollToSection = {ScrollToSection}
                 HomeRef = {HomeRef}
                 ServiceRef = {ServiceRef}
+                HowitworkRef = {HowitworkRef}
                 />
                 <Homepagehero 
                 HomeRef= {HomeRef}
@@ -36,6 +48,9 @@ const Home = () => {
                 />
                 <Servicesection 
                 ServiceRef = {ServiceRef}
+                />
+                <HowitworkSection
+                HowitworkRef = {HowitworkRef}
                 />
             </div>
         </div>
