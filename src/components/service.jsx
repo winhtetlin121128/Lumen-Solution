@@ -12,7 +12,7 @@ export default function Service({ ServiceRef }) {
                 <header className="w-full h-50 flex flex-col items-center">
                     <span className="pb-0.5 pt-0.5 pl-3 pr-3 text-center bg-[#ffb937] text-[#000000] font-[Inter] text-[13px] font-medium">WHAT WE DO</span>
 
-                    <h3 className="font-[Inter] mt-7 text-[30px] font-bold">How we help you build.</h3>
+                    <h3 className="font-[Inter] mt-7 text-[30px] font-bold">How we help you build</h3>
                     <p className="font-[Inter] mt-2 text-[15px] text-[#000000]/60 w-full lg:w-180 text-center">
                         Backed by developers with 1–3+ years of hands-on experience and 4 delivered projects, we cover product design, web and app development, custom solutions, and ongoing support.
                     </p>

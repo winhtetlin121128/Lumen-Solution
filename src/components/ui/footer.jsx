@@ -12,7 +12,7 @@ export default function Footer({ HomeRef, ScrollToSection}) {
     }
 
     return (
-        <div className="w-full h-100 border-t border-[#000000]/20 bg-[#000000] flex justify-center">
+        <div className="w-full h-[100%] lg:h-100 border-t border-[#000000]/20 bg-[#000000] flex justify-center">
             <footer className="w-full lg:w-320 h-full flex flex-col items-center gap-3 pl-15 pr-15 pt-5">
                 <div className="w-full flex flex-col gap-2">
                     <div className="w-full flex-col lg:flex-row flex items-center gap-3 border-b border-[#ffffff]/20 pb-10">

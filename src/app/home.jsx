@@ -4,6 +4,7 @@ import Homepagehero from '../components/hero';
 import Servicesection from '../components/service';
 import HowitworkSection from '../components/howitwork';
 import FAQssection from '../components/faq';
+import Projectsection from '../components/project';
 import Navbar from '../components/ui/navbar';
 import Footersection from '../components/ui/footer';
 import Background from '../components/ui/background';
@@ -16,6 +17,7 @@ const Home = () => {
     const ServiceRef = useRef(null);
     const HowitworkRef = useRef(null);
     const FAQRef = useRef(null);
+    const ProjectRef = useRef(null);
     
     useEffect(() => {
         const lenis = new Lenis();
@@ -43,6 +45,7 @@ const Home = () => {
                 <Navbar 
                 ScrollToSection = {ScrollToSection}
                 HomeRef = {HomeRef}
+                ProjectRef = {ProjectRef}
                 ServiceRef = {ServiceRef}
                 HowitworkRef = {HowitworkRef}
                 FAQRef = {FAQRef}
@@ -51,6 +54,9 @@ const Home = () => {
                 HomeRef= {HomeRef}
                 ServiceRef = {ServiceRef}
                 ScrollToSection={ScrollToSection}
+                />
+                <Projectsection 
+                ProjectRef = {ProjectRef}
                 />
                 <Servicesection 
                 ServiceRef = {ServiceRef}

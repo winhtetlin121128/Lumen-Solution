@@ -18,3 +18,39 @@ body::-webkit-scrollbar {
 html {
     scroll-behavior: smooth;
 }
+
+.project-vertical-scroll-tech {
+    display: flex;
+    width: max-content;
+    animation: TechScroll 50s linear infinite;
+    will-change: transform;
+}
+
+.project-vertical-scroll {
+    display: flex;
+    width: max-content;
+    animation: projectScroll 20s linear infinite;
+    will-change: transform;
+}
+
+.project-vertical-scroll:hover {
+    animation-play-state: paused;
+}
+
+@keyframes projectScroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes TechScroll {
+    from {
+        transform: translateX(-50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}

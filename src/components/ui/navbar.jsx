@@ -1,13 +1,15 @@
 const Menuitem = ["Home", "Project", "Services", "How it work", "FAQs", "More"];
 import Language from '/public/icon/language.png';
+import Dropdown from '../../components/ui/dropdown';
 
 import { useEffect, useState } from "react";
 import { data } from "react-router-dom";
 
-export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, HowitworkRef, FAQRef }) {
+export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, HowitworkRef, FAQRef, ProjectRef }) {
 
     const [isActive, setIsActive] = useState("Home");
     const [isScrolled, setIsScrolled] = useState(false);
+    const [isDropdown, setIsDropdown] = useState(false);
 
     useEffect(() => {
         const handleScroll = () => {
@@ -23,6 +25,11 @@ export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, Howitwork
         }
     }, []);
 
+    const handleDropdown = () => {
+        isDropdown === true ? setIsDropdown(false) : ""
+        isDropdown === false ? setIsDropdown(true) : ""
+    }
+
     const handleSession = (data) => {
         setIsActive(data)
 
@@ -30,10 +37,12 @@ export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, Howitwork
         data === "Services" ? ScrollToSection(ServiceRef) : ""
         data === "How it work" ? ScrollToSection(HowitworkRef) : ""
         data === "FAQs" ? ScrollToSection(FAQRef) : ""
+        data === "Project" ? ScrollToSection(ProjectRef) : ""
+        data === "More" ? handleDropdown() : ""
     }
 
     return (
-        <div className={`w-full h-18 flex justify-center sticky z-50 top-0 border-[#000000]/20 ${isScrolled ? "border-b border-[#000000]/20 bg-white/80 backdrop-blur-lg" : "bg-white border-b border-transparent"} transition-all duration-200`}>
+        <div className={`relative w-full h-18 flex flex-col items-center sticky z-50 top-0 border-[#000000]/20 ${isScrolled ? "border-b border-[#000000]/20 bg-white/80 backdrop-blur-lg" : "bg-white border-b border-transparent"} transition-all duration-200`}>
             <nav className="w-full h-full lg:w-320 flex justify-between items-center pl-5 pr-5">
                 <div className="w-[20%] flex items-center gap-3">
                     <span className='font-[LilitaOne] text-[18px] text-[#000000]/80'>Lumen</span>
@@ -56,6 +65,11 @@ export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, Howitwork
                     <button className="pl-3 pr-3 pt-1 pb-1 bg-[#000000] text-[#ffffff] rounded-3xl cursor-pointer">Contact</button>
                 </div>
             </nav>
+
+            <Dropdown 
+            isDropdown = {isDropdown}
+            setIsDropdown = {setIsDropdown}
+            />
         </div>
     )
 }

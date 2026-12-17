@@ -4,15 +4,15 @@ import Arrow from '/public/icon/arrow.png';
 
 export default function HeroSession({ ScrollToSection, HomeRef, ServiceRef }) {
     return (
-        <div ref={HomeRef} className="w-full h-[100vh] pt-20 justify-center flex items-center">
-            <div className="w-full lg:w-320 pb-30"> 
+        <div ref={HomeRef} className="w-full pt-20 justify-center flex items-center">
+            <div className="w-full lg:w-320 pb-20"> 
                 <header className="flex justify-center w-full h-20 items-center">
                     <span className="flex pl-4 pr-4 pt-1 pb-1 border border-[#000000]/20 font-[Inter] rounded-3xl flex items-center gap-2 text-[13px] text-[#000000]/60"><div className="w-2 h-2 rounded-3xl bg-green-600"></div>// Open for new projects</span>
                 </header>
 
                 <div className="w-full flex flex-col items-center">
                     <h3 className="font-[Inter] text-[30px] font-medium text-[#000000]/80">From bold ideas,</h3>
-                    <h3 className="font-[Inter] text-[30px] font-medium text-[#000000]/80"> to powerful <span className="font-bold">digital products.</span></h3>
+                    <h3 className="font-[Inter] text-[30px] font-medium text-[#000000]/80 text-center"> to powerful <span className="font-bold">digital products.</span></h3>
 
                     <p className="text-[15px] w-full lg:w-150 text-center mt-5 text-[#000000]/60 font-[Inter]">
                         We are Lumen — a passionate team of developers, innovators, and problem-solvers building digital experiences that make a difference.
@@ -22,6 +22,8 @@ export default function HeroSession({ ScrollToSection, HomeRef, ServiceRef }) {
                 </div>
 
                 <Techstack />
+
+                {/* <p className="text-[15px] w-full text-center mt-10 font-[Inter] font-medium">Trusted by 10+ clients and 3+ partner. </p> */}
             </div>
         </div>
     )
