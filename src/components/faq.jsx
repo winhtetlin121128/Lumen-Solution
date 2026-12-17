@@ -49,7 +49,7 @@ export default function FAQs({ FAQRef }) {
                 </header>
 
                 <div className="w-full flex justify-center">
-                    <ul className="w-[50%] border-t border-[#000000]/20 flex flex-col items-center">
+                    <ul className="w-full lg:w-[50%] border-t border-[#000000]/20 flex flex-col items-center">
                         {
                             FAQData.map((data, index) => {
                                 return (
