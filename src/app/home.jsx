@@ -5,6 +5,7 @@ import Servicesection from '../components/service';
 import HowitworkSection from '../components/howitwork';
 import FAQssection from '../components/faq';
 import Projectsection from '../components/project';
+import Contactsection from '../components/connect';
 import Navbar from '../components/ui/navbar';
 import Footersection from '../components/ui/footer';
 import Background from '../components/ui/background';
@@ -67,6 +68,7 @@ const Home = () => {
                 <FAQssection 
                 FAQRef = {FAQRef}
                 />
+                <Contactsection />
                 <Footersection 
                 ScrollToSection = {ScrollToSection}
                 HomeRef = {HomeRef}

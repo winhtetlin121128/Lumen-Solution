@@ -1,10 +1,10 @@
 import Service from "./service";
 import Techstack from "./ui/techstack";
 import Arrow from '/public/icon/arrow.png';
-import { Image1, Image2, Image3, Image4 } from '../assets/connectior.js';
+import { Image1, Image2, Image3, Image4, Image5 } from '../assets/connectior.js';
 import { useEffect } from "react";
 
-const Profiles = [Image1, Image2, Image3, Image4]
+const Profiles = [Image1, Image2, Image3, Image4, Image5]
 
 export default function HeroSession({ ScrollToSection, HomeRef, ProjectRef }) {
 
@@ -28,7 +28,7 @@ export default function HeroSession({ ScrollToSection, HomeRef, ProjectRef }) {
 
                 <Techstack />
 
-                <p className="text-[15px] w-full text-center mt-10 font-[Inter] font-medium text-[#000000]/70">Trusted technologies and developers. </p>
+                <p className="text-[15px] w-full text-center mt-10 font-[Inter] font-medium text-[#000000]/70">Trusted technologies and developers from ( <span className="text-[#000000]/60">Vietnam, Myanmar</span> ) </p>
 
                 <ul className="h-10 flex justify-center mt-5 items-center">
                     {

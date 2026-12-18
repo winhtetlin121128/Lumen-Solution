@@ -1,0 +1,21 @@
+
+export default function Connect() {
+    return (
+        <div className="flex justify-center items-center pb-30 pl-30 pr-30">
+            <div className="h-100 flex w-full lg:w-320 border border-[#000000]/20">
+                <div className="w-[50%] p-20 border-r border-[#000000]/20 h-full flex flex-col gap-20">
+                    <h3 className="font-[Inter] font-medium text-[17px] text-[#000000]/60">BUILT WITH LUMEN</h3>
+                    <p className="font-[Inter] text-[30px] font-medium w-100">Join the Lumen developer community and discuss about solution.</p>
+                </div>
+
+                <div className="w-[50%] h-full flex justify-center items-center p-20 flex-col gap-10">
+                    <h3 className="font-[Inter] font-medium text-[17px] text-[#000000]/60 w-full pl-5">Stay Connected</h3>
+                    <div className="w-[90%] h-30 border border-[#000000]/20 rounded-xl bg-[#f2f5f3] flex flex-col justify-center items-center pl-5 pr-5 gap-3">
+                        <input type="text" placeholder="Enter your email" className="h-10 w-full pl-3 rounded-md border-blue-400 outline-blue-400 transition duration-200 ease-in-out font-[Inter] text-[13px] "/>
+                        <button className="bg-green-600 text-[#ffffff] w-full h-10 font-[Inter] text-[15px] rounded-md">Join for community</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    )
+}

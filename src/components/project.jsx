@@ -35,7 +35,7 @@ export default function Projectshowcase({ ProjectRef }) {
                     </p>
                 </header>
 
-                <div className='w-full overflow-hidden mask-x-from-85% mask-x-to-98%'>
+                <div className='w-full  overflow-hidden mask-x-from-85% mask-x-to-98%'>
                     <ul className='project-vertical-scroll w-full flex justify-center items-center'>
                         {
                             [...project,...project].map((data, index) => {
