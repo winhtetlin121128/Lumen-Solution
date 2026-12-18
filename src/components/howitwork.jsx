@@ -53,7 +53,7 @@ export default function Howitwork({ HowitworkRef }) {
                     </p>
                 </header>
 
-                <div className="w-full flex justify-center mt-20 relative h-250">
+                <div className="w-full flex justify-center mt-20 relative">
                     <div className='h-full w-full flex'><Progressbar targetRef={HowitworkRef}/></div>
 
                     <ul className='flex flex-col gap-20 w-[64%] absolute'>
