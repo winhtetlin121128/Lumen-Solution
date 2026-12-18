@@ -3,13 +3,14 @@ import Language from '/public/icon/language.png';
 import Dropdown from '../../components/ui/dropdown';
 
 import { useEffect, useState } from "react";
-import { data } from "react-router-dom";
+import { useNavigate } from 'react-router-dom';
 
 export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, HowitworkRef, FAQRef, ProjectRef }) {
 
     const [isActive, setIsActive] = useState("Home");
     const [isScrolled, setIsScrolled] = useState(false);
     const [isDropdown, setIsDropdown] = useState(false);
+    const Navigate = useNavigate();
 
     useEffect(() => {
         const handleScroll = () => {
@@ -62,7 +63,7 @@ export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, Howitwork
 
                 <div className="flex gap-5 w-[20%] justify-end text-[13px] font-[Inter]">
                     <button className='flex items-center gap-2 cursor-pointer'><img src={Language} className='w-3.5'/>English</button>
-                    <button className="pl-3 pr-3 pt-1 pb-1 bg-[#000000] text-[#ffffff] rounded-3xl cursor-pointer">Contact</button>
+                    <button onClick={() => Navigate('/contact')} className="pl-3 pr-3 pt-1 pb-1 bg-[#000000] text-[#ffffff] rounded-3xl cursor-pointer">Contact</button>
                 </div>
             </nav>
 
