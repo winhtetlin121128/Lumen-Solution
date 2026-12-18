@@ -12,7 +12,7 @@ export default function Connect() {
                     <h3 className="font-[Inter] font-medium text-[17px] text-[#000000]/60 w-full pl-5">Stay Connected</h3>
                     <div className="w-[90%] h-30 border border-[#000000]/20 rounded-xl bg-[#f2f5f3] flex flex-col justify-center items-center pl-5 pr-5 gap-3">
                         <input type="text" placeholder="Enter your email" className="h-10 w-full pl-3 rounded-md border-gray-400 outline-gray-400 transition duration-200 ease-in-out font-[Inter] text-[13px] "/>
-                        <button className="bg-green-600 text-[#ffffff] w-full h-10 font-[Inter] text-[15px] rounded-md cursor-pointer active:scale-[0.95] transition duration-200">Join for community</button>
+                        <button className="bg-[#000000] text-[#ffffff] w-full h-10 font-[Inter] text-[15px] rounded-md cursor-pointer active:scale-[0.95] transition duration-200">Join for community</button>
                     </div>
                 </div>
             </div>
