@@ -3,12 +3,12 @@ const Tech = ["React", "Next.js", "TailwindCss", "JavaScript", "TypeScript", "HT
 
 export default function Techstack() {
     return (
-        <div className="w-full h-10 flex items-center justiy-center mt-20 mask-x-from-85% mask-x-to-98% overflow-hidden">
-            <ul className="project-vertical-scroll-tech flex gap-13 justify-center w-full lg:w-320">
+        <div className="w-full h-15 flex justiy-center mt-20 mask-x-from-85% mask-x-to-98% overflow-hidden border border-[#000000]/20">
+            <ul className="project-vertical-scroll-tech flex items-center justify-center h-full w-full lg:w-320">
                 {
                     [...Tech, ...Tech].map((data, index) => {
                         return (
-                            <li key={index} className="font-[Inter] font-bold text-[#000000]/50 text-[15px]">{data}</li>
+                            <li key={index} className="border-r border-l border-[#000000]/20 pl-5 pr-5 flex items-center justify-center font-[LilitaOne] text-[#000000]/50 text-[15px]">{data}</li>
                         )
                     })
                 }

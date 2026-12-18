@@ -53,23 +53,23 @@ export default function Howitwork({ HowitworkRef }) {
                     </p>
                 </header>
 
-                <div className="w-full flex justify-center mt-20 relative">
-                    <div className='h-full w-full flex'><Progressbar targetRef={HowitworkRef}/></div>
+                <div className="w-full flex justify-center mt-20 relative pl-10 lg:pl-57 pr-10 lg:pr-55">
+                    <div className='flex'><Progressbar targetRef={HowitworkRef}/></div>
 
-                    <ul className='flex flex-col gap-20 w-[64%] absolute'>
+                    <ul className='flex flex-col gap-20 w-full relative z-10'>
                         {
                             Data.map((data, index) => {
                                 return (
                                     <li key={index} className='flex flex-col font-[Inter] relative'>
-                                        <div className='flex gap-30'>
+                                        <div className='flex gap-10 md:gap-30 lg:gap-30'>
                                             <div className={`w-15 h-15 border border-[#000000]/20 flex justify-center items-center bg-[#ffffff] ${data.color === true ? "bg-blue-400 border-transparent" : ""}`}>
                                                 <img src={data.icon} className='w-6 h-6'/>
                                             </div>
                                             <h3 className='font-bold text-[20px] mt-1'>{data.title}</h3>
                                         </div>
-                                        <div className='pl-45'>
-                                            <p className='text-[15px]  leading-7 text-[#000000]/70'>{data.description}</p>
-                                            <div className='flex mt-5 items-center gap-5'>
+                                        <div className='pl-25 md:pl-45 lg:pl-45'>
+                                            <p className='text-[15px] leading-7 text-[#000000]/70'>{data.description}</p>
+                                            <div className='flex mt-5 items-start gap-5'>
                                                 <div className={`w-0.5 h-5 bg-yellow-400 ${data.span === "" ? 'hidden' : ""}`}></div>
                                                 <span className='text-[15px]'>{data.span}</span>
                                             </div>

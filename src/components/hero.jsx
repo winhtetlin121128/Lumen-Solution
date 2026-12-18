@@ -1,8 +1,13 @@
 import Service from "./service";
 import Techstack from "./ui/techstack";
 import Arrow from '/public/icon/arrow.png';
+import { Image1, Image2, Image3, Image4 } from '../assets/connectior.js';
+import { useEffect } from "react";
 
-export default function HeroSession({ ScrollToSection, HomeRef, ServiceRef }) {
+const Profiles = [Image1, Image2, Image3, Image4]
+
+export default function HeroSession({ ScrollToSection, HomeRef, ProjectRef }) {
+
     return (
         <div ref={HomeRef} className="w-full pt-20 justify-center flex items-center">
             <div className="w-full lg:w-320 pb-20"> 
@@ -18,12 +23,23 @@ export default function HeroSession({ ScrollToSection, HomeRef, ServiceRef }) {
                         We are Lumen — a passionate team of developers, innovators, and problem-solvers building digital experiences that make a difference.
                     </p>
 
-                    <button onClick={() => ScrollToSection(ServiceRef)} className="bg-[#000000] text-[#ffffff] mt-10 pl-4 pr-4 pt-2 pb-2 rounded-3xl text-[15px] cursor-pointer flex items-center gap-3 hover:scale-[1.05] transition duration-150 shadow-lg">Get Started <div className="border p-1 rounded-3xl"><img src={Arrow} className="w-3"/></div></button>
+                    <button onClick={() => ScrollToSection(ProjectRef)} className="bg-[#000000] text-[#ffffff] mt-10 pl-4 pr-4 pt-2 pb-2 rounded-3xl text-[15px] cursor-pointer flex items-center gap-3 hover:scale-[1.05] transition duration-150 shadow-lg">Get Started <div className="border p-1 rounded-3xl"><img src={Arrow} className="w-3"/></div></button>
                 </div>
 
                 <Techstack />
 
-                {/* <p className="text-[15px] w-full text-center mt-10 font-[Inter] font-medium">Trusted by 10+ clients and 3+ partner. </p> */}
+                <p className="text-[15px] w-full text-center mt-10 font-[Inter] font-medium text-[#000000]/70">Trusted technologies and developers. </p>
+
+                <ul className="h-10 flex justify-center mt-5 items-center">
+                    {
+                        Profiles.map((data, index) => {
+                            return (
+                                <div style={{ backgroundImage: `url(${data})`}} key={index} className="h-9 w-9 rounded-[50%] -ml-2 bg-cover"></div>
+                            )
+                        })
+                    }
+                    <span className="font-[Inter] ml-3 text-[15px] text-[#000000]/70 text-blue-400">10+</span>
+                </ul>
             </div>
         </div>
     )

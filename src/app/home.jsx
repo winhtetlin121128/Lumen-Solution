@@ -52,7 +52,7 @@ const Home = () => {
                 />
                 <Homepagehero 
                 HomeRef= {HomeRef}
-                ServiceRef = {ServiceRef}
+                ProjectRef = {ProjectRef}
                 ScrollToSection={ScrollToSection}
                 />
                 <Projectsection 
