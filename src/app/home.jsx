@@ -12,6 +12,8 @@ import Background from '../components/ui/background';
 import Lenis from 'lenis';
 import Processbar from '../components/ui/process';
 
+import { motion } from 'motion/react'
+
 const Home = () => {
 
     const HomeRef = useRef(null);
@@ -37,7 +39,10 @@ const Home = () => {
     }
 
     return (
-        <div className='w-full h-full flex flex-col relative'>
+        <motion.div 
+        initial = {{ opacity: 0 }}
+        animate = {{ opacity: 1 }}
+        className='w-full h-full flex flex-col relative'>
 
             <Background />
 
@@ -74,7 +79,7 @@ const Home = () => {
                 HomeRef = {HomeRef}
                 />
             </div>
-        </div>
+        </motion.div>
     )
 }
 

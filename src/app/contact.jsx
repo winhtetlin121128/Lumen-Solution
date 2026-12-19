@@ -1,9 +1,14 @@
 import Navbar from "../components/ui/navbar"
 import Footer from '../components/ui/footer'
 
+import { motion } from 'motion/react'
+
 export default function Contactroute() {
     return (
-        <div className="w-full flex flex-col justify-between">
+        <motion.div 
+        initial = {{ opacity: 0 }}
+        animate = {{ opacity: 1 }}
+        className="w-full flex flex-col justify-between">
             <div className="w-full">
                 <Navbar />
                 <div className="w-full justify-center pb-10 flex p-3 lg:p-10">
@@ -54,6 +59,6 @@ export default function Contactroute() {
                 </div>
             </div>
             <Footer />
-        </div>
+        </motion.div>
     )
 }
