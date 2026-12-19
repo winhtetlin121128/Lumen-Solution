@@ -6,8 +6,9 @@ import { motion } from 'motion/react'
 export default function Contactroute() {
     return (
         <motion.div 
-        initial = {{ opacity: 0 }}
+        initial = {{ opacity: 0}}
         animate = {{ opacity: 1 }}
+        transition={{ delay: 0.20, duration: 0.30 }}
         className="w-full flex flex-col justify-between">
             <div className="w-full">
                 <Navbar />
