@@ -46,7 +46,7 @@ export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, Howitwork
         <div className={`relative w-full h-18 flex flex-col items-center sticky z-50 top-0 border-[#000000]/20 ${isScrolled ? "border-b border-[#000000]/20 bg-white/80 backdrop-blur-lg" : "bg-white border-b border-transparent"} transition-all duration-200`}>
             <nav className="w-full h-full lg:w-320 flex justify-between items-center pl-5 pr-5">
                 <div className="w-[20%] flex items-center gap-3">
-                    <span onClick={() => Navigate('/')} className='font-[LilitaOne] text-[18px] text-[#000000]/80'>Lumen</span>
+                    <span onClick={() => Navigate('/')} className='font-[LilitaOne] text-[18px] text-[#000000]/80 cursor-pointer'>Lumen</span>
                 </div>
 
                 <ul className="hidden lg:flex gap-1 items-center w-[60%] justify-center text-[13px]">

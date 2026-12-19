@@ -18,10 +18,18 @@ export default function Contactroute() {
                                 </p>
                             </header>
 
-                            <div className="h-full w-full mt-10">
-                                <li className="list-none font-[Inter] flex flex-col gap-3">
+                            <div className="h-full w-full mt-10 flex flex-col gap-3">
+                                <li className="list-none font-[Inter] flex flex-col gap-1">
                                     <h3 className="text-[18px] font-medium ">Our Office</h3>
                                     <p className="text-[15px] text-[#000000]/60">Yangon, Myanmar - Hanoi, Vietnam</p>
+                                </li>
+                                <li className="list-none font-[Inter] flex flex-col gap-1">
+                                    <h3 className="text-[18px] font-medium ">Email</h3>
+                                    <p className="text-[15px] text-[#000000]/60">lumensolution@gmail.com</p>
+                                </li>
+                                <li className="list-none font-[Inter] flex flex-col gap-1">
+                                    <h3 className="text-[18px] font-medium ">Opening Hours</h3>
+                                    <p className="text-[15px] text-[#000000]/60">10:00 AM - 17:00 PM <span className="text-green-400">( Open now )</span></p>
                                 </li>
                             </div>
                         </div>
