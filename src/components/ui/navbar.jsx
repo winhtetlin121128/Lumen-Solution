@@ -27,9 +27,43 @@ export default function Navbar({ ScrollToSection, HomeRef, ServiceRef, Howitwork
     }, []);
 
     const handleDropdown = () => {
-        isDropdown === true ? setIsDropdown(false) : ""
-        isDropdown === false ? setIsDropdown(true) : ""
+        setIsDropdown(prev => !prev)
     }
+
+    useEffect(() => {
+        const sections = [
+            { name: "Home", ref: HomeRef },
+            { name: "Project", ref: ProjectRef },
+            { name: "Services", ref: ServiceRef },
+            { name: "How it work", ref: HowitworkRef },
+            { name: "FAQs", ref: FAQRef },
+        ];
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        setIsActive(entry.target.dataset.section);
+                    }
+                });
+            },
+            {
+                root: null,
+                threshold: 0,
+                rootMargin: "-25% 0px -65% 0px",
+            }
+        );
+
+        sections.forEach(({ name, ref }) => {
+            if (ref?.current) {
+                ref.current.dataset.section = name;
+                observer.observe(ref.current);
+            }
+        });
+
+        return () => observer.disconnect();
+
+    }, [HomeRef, ProjectRef, ServiceRef, HowitworkRef, FAQRef]);
 
     const handleSession = (data) => {
         setIsActive(data)
