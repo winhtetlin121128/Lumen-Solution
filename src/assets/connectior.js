@@ -13,4 +13,11 @@ import { default as Image3 } from '/public/people/image3.jpg';
 import { default as Image4 } from '/public/people/image4.jpg';
 import { default as Image5 } from '/public/people/image5.jpg';
 
-export { MeeEain, Gradient, Lumen, Developx, Discover, Design, Build, Launch, Complete, Image1, Image2, Image3, Image4, Image5 }
+import { default as Home } from '/public/icon/home.png';
+import { default as Task } from '/public/icon/list.png';
+import { default as Project } from '/public/icon/project.png';
+import { default as Inbox } from '/public/icon/inbox.png';
+import { default as Spam } from '/public/icon/spam.png';
+import { default as Staff } from '/public/icon/staff.png';
+
+export { MeeEain, Gradient, Lumen, Developx, Discover, Design, Build, Launch, Complete, Image1, Image2, Image3, Image4, Image5, Home, Task, Project, Inbox, Spam, Staff }
