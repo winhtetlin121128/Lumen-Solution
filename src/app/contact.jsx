@@ -4,7 +4,7 @@ import Footer from '../components/ui/footer'
 import { motion } from 'motion/react'
 import { useState } from 'react'
 
-const API_URL = import.meta.env.VITE_API_URL || 'lumen-backend-production-ae660b3b.up.railway.app'
+const API_URL = import.meta.env.VITE_API_URL || 'https://lumen-backend-production-ae660b3b.up.railway.app'
 
 export default function Contactroute() {
     const [form, setForm] = useState({ name: '', email: '', message: '' })
