@@ -6,7 +6,7 @@ import { useState } from 'react'
 
 const API_URL = (
     import.meta.env.VITE_API_URL ||
-    'https://lumen-backend-production-2059844d.up.railway.app'
+    'http://localhost:5000'
 ).replace(/\/$/, '')
 
 export default function Contactroute() {

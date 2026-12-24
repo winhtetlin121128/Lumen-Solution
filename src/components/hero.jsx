@@ -1,10 +1,10 @@
 import Service from "./service";
 import Techstack from "./ui/techstack";
 import Arrow from '/public/icon/arrow.png';
-import { Image1, Image2, Image3, Image4, Image5 } from '../assets/connectior.js';
+import { Image1, Image2, Image3, Image4, Image5, Image6, Image7 } from '../assets/connectior.js';
 import { useEffect } from "react";
 
-const Profiles = [Image1, Image2, Image3, Image4, Image5]
+const Profiles = [Image1, Image2, Image3, Image4, Image5, Image6, Image7 ]
 
 export default function HeroSession({ ScrollToSection, HomeRef, ProjectRef }) {
 
